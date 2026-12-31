@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 210 20% 98%; --surface: 0 0% 100%; --border: 214 20% 90%;
+  --fg: 222 25% 14%; --muted: 218 12% 46%; --accent: 221 70% 45%; --accent-fg: 0 0% 100%; --danger: 0 70% 48%;
+}
+.dark {
+  --bg: 222 22% 9%; --surface: 222 20% 12%; --border: 222 15% 20%;
+  --fg: 210 20% 94%; --muted: 218 10% 62%; --accent: 217 85% 62%; --accent-fg: 222 25% 8%; --danger: 0 75% 62%;
+}
+body { @apply bg-bg text-fg font-sans antialiased text-sm; }
